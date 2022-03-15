@@ -14,7 +14,7 @@
 
 - Native SDK
   - https://github.com/OneSignal/OneSignal-Android-SDK
-  - https://github.com/OneSignal/OneSignal-iOS-SDK- 
+  - https://github.com/OneSignal/OneSignal-iOS-SDK
 - 기기 정보 `game_version` 에 적절한 값이 세팅되는지 확인
 - (안드로이드 예시) 아래와 같이 구현되어있는데, versionName 을 참조하도록 변경 후 `.aar` 빌드 & RN 프로젝트에 추가
   - `react-native-onesignal` 에서 필요로 하는 SDK 버전 checkout > 코드 수정 > 빌드
