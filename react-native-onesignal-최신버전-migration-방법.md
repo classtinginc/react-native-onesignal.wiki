@@ -48,9 +48,6 @@ deviceInfo.put("game_version", packageManager.getPackageInfo(packageName, 0).ver
 1. base 브랜치로 classting 브랜치를 지정한 변경사항 PR 생성
 2. 머지된 이후 classting 브랜치에서 `package.json` 파일의 `version`을 변경, ex) 4.4.0-ct.1, 4.3.6-ct.6
 3. 다음 명령어를 실행하여 배포 스크립트 실행 , ex) `yarn release 4.4.0-ct.1`, 명령어의 args로 배포할 버전을 입력
-4. github에 branch, tag가 제대로 생성되었는지 확인
-5. 생성된 branch 및 tag에서 dist 폴더가 표시되는지 확인
-6. classting-rn 레포 package.json에 기입된 react-native-onesignal의 버전 내용 변경 및 의존성 재설치
 
 ## TroubleShooting
 
